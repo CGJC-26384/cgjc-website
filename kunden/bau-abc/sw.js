@@ -1,5 +1,5 @@
 // Offline-Kopie des Kundenbereichs. Version wird beim Bauen gesetzt.
-const CACHE = "kundenbereich-202612172212";
+const CACHE = "kundenbereich-202612172226";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", event => {
