@@ -1,0 +1,21 @@
+/* Gemeinsame Gestaltung der CGJC-Seiten, baut auf dem Stil des Schulrechners auf */
+@import url("schulrechner/style.css");
+
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 40px; }
+.tile {
+  display: block; text-decoration: none; color: var(--ink);
+  background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 32px;
+  transition: border-color .15s, transform .15s;
+}
+.tile:hover { border-color: var(--gold); transform: translateY(-2px); }
+.tile .kick { margin-bottom: 8px; }
+.tile h3 { font-size: 26px; margin: 0 0 10px; }
+.tile p { color: var(--muted); }
+.tile .more { display: inline-block; margin-top: 18px; font-weight: 700; color: var(--navy); }
+.tile-img { border-radius: 12px; margin-bottom: 20px; aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
+.tile.planned { background: var(--soft); border-style: dashed; }
+.tile.planned:hover { transform: none; border-color: var(--line); }
+
+@media (max-width: 900px) {
+  .tiles { grid-template-columns: 1fr; }
+}
